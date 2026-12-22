@@ -1,0 +1,15 @@
+<Application x:Class="ChudoObuv.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="MainBrush" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="PanelBrush" Color="#D2F6E7"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#70B2AF"/>
+        <SolidColorBrush x:Key="LowBrush" Color="#FF8080"/>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="2"/>
+        </Style>
+    </Application.Resources>
+</Application>
